@@ -1,12 +1,596 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dane Frisch | Portfolio</title>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Dane Frisch | Portfolio</title><style>
-:root{--bg:#f6f8fb;--ink:#192b3d;--muted:#4c6071;--teal:#147b83;--line:#d9e2ea;--card:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Segoe UI,Arial,sans-serif;line-height:1.5}a{color:inherit}a:focus-visible,.scroll-list:focus-visible{outline:3px solid var(--teal);outline-offset:3px}header{background:white;border-bottom:1px solid var(--line)}nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{font-weight:800;font-size:20px;letter-spacing:.06em}.links{display:flex;gap:20px}.links a{text-decoration:none;color:var(--muted);font-size:14px}.links a:hover{color:var(--teal)}main{max-width:1180px;margin:auto;padding:0 24px 40px}.columns{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(25px,4vw,62px)}.hero{padding:50px 0 37px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--teal);font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}.hero h1{font-size:clamp(36px,4.6vw,59px);letter-spacing:-.05em;line-height:1.08;margin:14px 0 19px}.hero h1 span{color:var(--teal)}p{color:var(--muted);font-size:15px;margin:0 0 14px}.section{padding:31px 0;border-bottom:1px solid var(--line)}h2{font-size:25px;letter-spacing:-.02em;margin:0 0 14px}.work-area{padding:50px 0 24px}.work-area>p{font-size:14px}.group{margin-top:24px}.group-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}.group h3{font-size:17px;margin:0}.group-head span{font-size:11px;color:#6a8290}.scroll-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-height:284px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#91b7c2 #eaf1f4;padding:3px 9px 10px 2px;align-content:start}.tile{min-height:258px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:8px;box-shadow:0 3px 14px #173b5210}.tile .status{font-size:10px;font-weight:750;color:var(--teal);text-transform:uppercase;letter-spacing:.07em}.tile h4{font-size:16px;line-height:1.25;margin:0}.tile p{font-size:12px;line-height:1.45;margin:0}.facts{border-top:1px solid var(--line);padding-top:9px;margin-top:auto;display:grid;gap:7px}.facts div{display:grid;gap:2px}.facts strong{font-size:10px;text-transform:uppercase;color:#28596a;letter-spacing:.04em}.facts span{font-size:11px;color:#4a5e70}.placeholder{background:#fafdff;border-style:dashed}.placeholder .status{color:#758d99}.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.button{display:inline-block;text-decoration:none;border:1px solid #a5bac5;border-radius:8px;padding:10px 13px;font-size:13px}.button.primary{background:var(--teal);color:white;border-color:var(--teal);font-weight:700}footer{border-top:1px solid var(--line);padding:18px 0;color:#8395a3;font-size:12px}@media(max-width:900px){.columns{grid-template-columns:1fr;gap:0}.work-area{padding:30px 0}.profile{display:contents}.hero{grid-row:1}.about{grid-row:2}.work-area{grid-row:3}.contact-section{grid-row:4}.columns{display:grid}}@media(max-width:540px){nav{padding:14px}.brand{font-size:16px}.links{gap:10px}.links a{font-size:12px}main{padding:0 16px 25px}.scroll-list{grid-template-columns:1fr;max-height:440px}.tile{min-height:200px}}
+  <style>
+    /* =========================
+       Theme Variables & Reset
+       ========================= */
+    :root {
+      --bg: #f6f8fb;
+      --ink: #192b3d;
+      --muted: #4c6071;
+      --teal: #147b83;
+      --line: #d9e2ea;
+      --card: #fff;
+    }
 
-/* Make room for transparent AI-assistance and personal-contribution details. */
-.scroll-list{max-height:380px}
-.tile{min-height:354px}
-.facts{gap:8px}
-.facts span{line-height:1.4}
-@media(max-width:540px){.scroll-list{max-height:490px}.tile{min-height:0}}
-</style></head><body><header><nav><div class="brand">DANE FRISCH</div><div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav></header><main><div class="columns"><div class="profile"><section class="hero"><div class="eyebrow">Technology · Engineering · Systems</div><h1>Exploring <span>how systems work.</span></h1><p>I'm interested in how technology, people, and processes connect, and how thoughtful design can make complicated tasks simpler.</p></section><section class="section about" id="about"><h2>About me</h2><p>I'm a student at Grand Rapids Community College exploring pathways in engineering, technology, and systems design. I enjoy looking at how the pieces of a problem fit together, organizing information, and building practical tools that help people make decisions or work more effectively.</p><p>My interests cross technical and business areas. I'm especially drawn to projects where I can understand a process, identify what's missing, and turn an idea into something useful.</p><p>I use AI as a tool to explore ideas, develop solutions, and accelerate learning. I define the problem and requirements, review AI-assisted work, test results, and decide how the solution should function.</p></section><section class="section contact-section" id="contact"><h2>Contact</h2><p>Interested in a project or opportunity? Reach out to arrange a time to talk.</p><div class="contact-actions"><a class="button primary" href="mailto:dane.frisch0@gmail.com?subject=Meeting%20Request&amp;body=Hello%20Dane%2C%0A%0AI%27d%20like%20to%20arrange%20a%20time%20to%20connect.%0A%0AMy%20availability%3A%20%0A%0AThank%20you%2C%0A">Request a meeting</a><a class="button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dane.frisch0%40gmail.com&amp;su=Meeting%20Request" rel="noopener noreferrer" target="_blank">Open Gmail</a><a class="button" href="tel:+16164984019">616-498-4019</a></div><p style="font-size:12px;margin-top:12px">Email: <a href="mailto:dane.frisch0@gmail.com">dane.frisch0@gmail.com</a></p></section></div><section class="work-area" id="work"><h2>Work &amp; projects</h2><p>Current and previous work are separated below. Project tiles show the tools, AI assistance, and my contributions. Previous-work slots remain placeholders until completed projects are added.</p><div class="group"><div class="group-head"><h3>Current work</h3><span>Scroll for more ↓</span></div><div aria-label="Current work, scrollable" class="scroll-list" role="region" tabindex="0"><article class="tile"><div class="status">In progress</div><h4>Degree pathway planner</h4><p>Organizing college courses and transfer requirements to compare education pathways.</p><div class="facts"><div><strong>My contribution</strong><span>Selected planning requirements, compared course information, identified mismatches, and refined the workbook.</span></div><div><strong>Tools</strong><span>Microsoft Excel</span></div><div><strong>Skills</strong><span>Information organization, requirements comparison</span></div><div><strong>AI assistance</strong><span>Formula and layout suggestions, troubleshooting support</span></div></div></article><article class="tile"><div class="status">In progress</div><h4>Email-to-calendar workflow</h4><p>Exploring an appointment process from incoming email to confirmed invitation.</p><div class="facts"><div><strong>My contribution</strong><span>Defined the scheduling process and constraints, worked through Gmail integration, and tested the flow.</span></div><div><strong>Tools</strong><span>Power Automate, Gmail</span></div><div><strong>Skills</strong><span>Workflow design, automation, troubleshooting</span></div><div><strong>AI assistance</strong><span>Workflow guidance, configuration suggestions, troubleshooting</span></div></div></article><article class="tile"><div class="status">In development</div><h4>Membership directory</h4><p>Designing member records and sequential IDs for an organized directory.</p><div class="facts"><div><strong>My contribution</strong><span>Specified required fields, ID numbering rules, and how the directory should be organized.</span></div><div><strong>Tools</strong><span>Excel, Office Scripts</span></div><div><strong>Skills</strong><span>Data structure, administrative automation</span></div><div><strong>AI assistance</strong><span>Spreadsheet structure and script suggestions</span></div></div></article><article class="tile"><div class="status">Developing</div><h4>Student project coordination</h4><p>Planning project documentation, responsibilities, and future student handoffs.</p><div class="facts"><div><strong>My contribution</strong><span>Defined the goal of student continuity, responsibilities, and handoff needs.</span></div><div><strong>Tools</strong><span>Excel, documentation planning</span></div><div><strong>Skills</strong><span>Project organization, continuity planning</span></div><div><strong>AI assistance</strong><span>Planning and documentation suggestions</span></div></div></article></div></div><div class="group"><div class="group-head"><h3>Previous work</h3><span>Scroll for more ↓</span></div><div aria-label="Previous work, scrollable" class="scroll-list" role="region" tabindex="0"><article class="tile placeholder"><div class="status">Add completed project</div><h4>Previous project 1</h4><p>Reserved for work you have finished. Add the outcome, tools, and skills.</p></article><article class="tile placeholder"><div class="status">Add completed project</div><h4>Previous project 2</h4><p>Reserved for a previous project, creation, or task.</p></article><article class="tile placeholder"><div class="status">Available slot</div><h4>Previous project 3</h4><p>Another completed-work entry can go here.</p></article><article class="tile placeholder"><div class="status">Available slot</div><h4>Previous project 4</h4><p>Another completed-work entry can go here.</p></article></div></div></section></div><footer>© <span id="year"></span> Dane Frisch</footer></main><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible,
+    .scroll-list:focus-visible {
+      outline: 3px solid var(--teal);
+      outline-offset: 3px;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0 0 14px;
+    }
+
+    h2 {
+      font-size: 25px;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+    }
+
+    /* =========================
+       Header & Navigation
+       ========================= */
+    header {
+      background: white;
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      max-width: 1180px;
+      margin: auto;
+      padding: 17px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 0.06em;
+    }
+
+    .links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .links a:hover {
+      color: var(--teal);
+    }
+
+    /* =========================
+       Main Layout
+       ========================= */
+    main {
+      max-width: 1180px;
+      margin: auto;
+      padding: 0 24px 40px;
+    }
+
+    .columns {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: clamp(25px, 4vw, 62px);
+    }
+
+    .section {
+      padding: 31px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    /* =========================
+       Hero Section
+       ========================= */
+    .hero {
+      padding: 50px 0 37px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 4.6vw, 59px);
+      letter-spacing: -0.05em;
+      line-height: 1.08;
+      margin: 14px 0 19px;
+    }
+
+    .hero h1 span {
+      color: var(--teal);
+    }
+
+    /* =========================
+       Work & Project Cards
+       ========================= */
+    .work-area {
+      padding: 50px 0 24px;
+    }
+
+    .work-area > p {
+      font-size: 14px;
+    }
+
+    .group {
+      margin-top: 24px;
+    }
+
+    .group-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .group h3 {
+      font-size: 17px;
+      margin: 0;
+    }
+
+    .group-head span {
+      font-size: 11px;
+      color: #6a8290;
+    }
+
+    /* Scrollable grid sized for AI-assistance and contribution details */
+    .scroll-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      max-height: 380px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: #91b7c2 #eaf1f4;
+      padding: 3px 9px 10px 2px;
+      align-content: start;
+    }
+
+    .tile {
+      min-height: 354px;
+      min-width: 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: 0 3px 14px #173b5210;
+    }
+
+    .tile .status {
+      font-size: 10px;
+      font-weight: 750;
+      color: var(--teal);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+
+    .tile h4 {
+      font-size: 16px;
+      line-height: 1.25;
+      margin: 0;
+    }
+
+    .tile p {
+      font-size: 12px;
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    .facts {
+      border-top: 1px solid var(--line);
+      padding-top: 9px;
+      margin-top: auto;
+      display: grid;
+      gap: 8px;
+    }
+
+    .facts div {
+      display: grid;
+      gap: 2px;
+    }
+
+    .facts strong {
+      font-size: 10px;
+      text-transform: uppercase;
+      color: #28596a;
+      letter-spacing: 0.04em;
+    }
+
+    .facts span {
+      font-size: 11px;
+      color: #4a5e70;
+      line-height: 1.4;
+    }
+
+    .placeholder {
+      background: #fafdff;
+      border-style: dashed;
+    }
+
+    .placeholder .status {
+      color: #758d99;
+    }
+
+    /* =========================
+       Contact & Buttons
+       ========================= */
+    .contact-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      text-decoration: none;
+      border: 1px solid #a5bac5;
+      border-radius: 8px;
+      padding: 10px 13px;
+      font-size: 13px;
+    }
+
+    .button.primary {
+      background: var(--teal);
+      color: white;
+      border-color: var(--teal);
+      font-weight: 700;
+    }
+
+    /* =========================
+       Footer
+       ========================= */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 18px 0;
+      color: #8395a3;
+      font-size: 12px;
+    }
+
+    /* =========================
+       Responsive Breakpoints
+       ========================= */
+    @media (max-width: 900px) {
+      .columns {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .work-area {
+        padding: 30px 0;
+      }
+
+      .profile {
+        display: contents;
+      }
+
+      .hero {
+        grid-row: 1;
+      }
+
+      .about {
+        grid-row: 2;
+      }
+
+      .work-area {
+        grid-row: 3;
+      }
+
+      .contact-section {
+        grid-row: 4;
+      }
+    }
+
+    @media (max-width: 540px) {
+      nav {
+        padding: 14px;
+      }
+
+      .brand {
+        font-size: 16px;
+      }
+
+      .links {
+        gap: 10px;
+      }
+
+      .links a {
+        font-size: 12px;
+      }
+
+      main {
+        padding: 0 16px 25px;
+      }
+
+      .scroll-list {
+        grid-template-columns: 1fr;
+        max-height: 490px;
+      }
+
+      .tile {
+        min-height: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header / Navigation -->
+  <header>
+    <nav>
+      <div class="brand">DANE FRISCH</div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <div class="columns">
+
+      <!-- Left Column: Hero, About, Contact -->
+      <div class="profile">
+        <section class="hero">
+          <div class="eyebrow">Technology · Engineering · Systems</div>
+          <h1>Exploring <span>how systems work.</span></h1>
+          <p>
+            I'm interested in how technology, people, and processes connect, and how
+            thoughtful design can make complicated tasks simpler.
+          </p>
+        </section>
+
+        <section class="section about" id="about">
+          <h2>About me</h2>
+          <p>
+            I'm a student at Grand Rapids Community College exploring pathways in
+            engineering, technology, and systems design. I enjoy looking at how the
+            pieces of a problem fit together, organizing information, and building
+            practical tools that help people make decisions or work more effectively.
+          </p>
+          <p>
+            My interests cross technical and business areas. I'm especially drawn to
+            projects where I can understand a process, identify what's missing, and
+            turn an idea into something useful.
+          </p>
+          <p>
+            I use AI as a tool to explore ideas, develop solutions, and accelerate
+            learning. I define the problem and requirements, review AI-assisted work,
+            test results, and decide how the solution should function.
+          </p>
+        </section>
+
+        <section class="section contact-section" id="contact">
+          <h2>Contact</h2>
+          <p>Interested in a project or opportunity? Reach out to arrange a time to talk.</p>
+
+          <div class="contact-actions">
+            <a
+              class="button primary"
+              href="mailto:dane.frisch0@gmail.com?subject=Meeting%20Request&amp;body=Hello%20Dane%2C%0A%0AI%27d%20like%20to%20arrange%20a%20time%20to%20connect.%0A%0AMy%20availability%3A%20%0A%0AThank%20you%2C%0A"
+            >
+              Request a meeting
+            </a>
+            <a
+              class="button"
+              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dane.frisch0%40gmail.com&amp;su=Meeting%20Request"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Gmail
+            </a>
+            <a class="button" href="tel:+16164984019">616-498-4019</a>
+          </div>
+
+          <p style="font-size: 12px; margin-top: 12px;">
+            Email: <a href="mailto:dane.frisch0@gmail.com">dane.frisch0@gmail.com</a>
+          </p>
+        </section>
+      </div>
+      
+
+      <!-- Right Column: Work & Projects -->
+
+      
+      <section class="work-area" id="work">
+        <h2>Work &amp; projects</h2>
+        <p>
+          Below you will find a brief overview of completed projects. For more detail into each one, the Github link 
+          is displayed. 
+        </p>
+
+        <!-- Current Work -->
+        <div class="group">
+          <div class="group-head">
+            <h3>Current work</h3>
+            <span>Scroll for more ↓</span>
+          </div>
+
+          <div class="scroll-list" role="region" aria-label="Current work, scrollable" tabindex="0">
+            <article class="tile">
+              <div class="status">[GITHUB Link Insert</div>
+              <h4>Degree pathway planner</h4>
+              <p>Organizing college courses and transfer requirements to compare educational pathways.</p>
+              <div class="facts">
+                <div>
+                  <strong>Complete</strong>
+                  <span>Selected planning requirements, compared course information, identified mismatches, and refined the workbook.</span>
+                </div>
+                <div>
+                  <strong>Tools</strong>
+                  <span>Microsoft Excel</span>
+                </div>
+                <div>
+                  <strong>Skills</strong>
+                  <span>Information organization, requirements comparison</span>
+                </div>
+                <div>
+                  <strong>AI assistance</strong>
+                  <span>Formula and layout suggestions, troubleshooting support</span>
+                </div>
+                <div>
+                  <strong>Amount of time to complete</strong>
+                  <span>[insert time]</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="status">GITHUB Link Insert</div>
+              <h4>Email-to-calendar workflow</h4>
+              <p>Exploring an appointment process from incoming email to confirmed invitation.</p>
+              <div class="facts">
+                <div>
+                  <strong>Project Deliverables</strong>
+                  <span>Defined the scheduling process and constraints, worked through Gmail integration, and tested the flow.</span>
+                </div>
+                <div>
+                  <strong>Tools</strong>
+                  <span>Power Automate, Gmail</span>
+                </div>
+                <div>
+                  <strong>Skills</strong>
+                  <span>Workflow design, automation, troubleshooting</span>
+                </div>
+                <div>
+                  <strong>AI assistance</strong>
+                  <span>Workflow guidance, configuration suggestions, troubleshooting</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="status">GITHUB Link Insert</div>
+              <h4>Membership directory</h4>
+              <p>Designing member records and sequential IDs for an organized directory.</p>
+              <div class="facts">
+                <div>
+                  <strong>Project Deliverables</strong>
+                  <span>Specified required fields, ID numbering rules, and how the directory should be organized.</span>
+                </div>
+                <div>
+                  <strong>Tools</strong>
+                  <span>Excel, Office Scripts</span>
+                </div>
+                <div>
+                  <strong>Skills</strong>
+                  <span>Data structure, administrative automation</span>
+                </div>
+                <div>
+                  <strong>AI assistance</strong>
+                  <span>Spreadsheet structure and script suggestions</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="status">Developing</div>
+              <h4>Student project coordination</h4>
+              <p>Planning project documentation, responsibilities, and future student handoffs.</p>
+              <div class="facts">
+                <div>
+                  <strong>Project deliverables</strong>
+                  <span>Defined the goal of student continuity, responsibilities, and handoff needs.</span>
+                </div>
+                <div>
+                  <strong>Tools</strong>
+                  <span>Excel, documentation planning</span>
+                </div>
+                <div>
+                  <strong>Skills</strong>
+                  <span>Project organization, continuity planning</span>
+                </div>
+                <div>
+                  <strong>AI assistance</strong>
+                  <span>Planning and documentation suggestions</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+    
+            </article>
+
+            <article class="tile placeholder">
+              <div class="status">GITHUB Link Insert</div>
+              <h4>Previous project 2</h4>
+              <p>Reserved for a previous project, creation, or task.</p>
+            </article>
+
+            <article class="tile placeholder">
+              <div class="status">Available slot</div>
+              <h4>Previous project 3</h4>
+              <p>Another completed-work entry can go here.</p>
+            </article>
+
+            <article class="tile placeholder">
+              <div class="status">Available slot</div>
+              <h4>Previous project 4</h4>
+              <p>Another completed-work entry can go here.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      © <span id="year"></span> Dane Frisch
+    </footer>
+  </main>
+
+  <script>
+    // Automatically keep the copyright year up to date
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
