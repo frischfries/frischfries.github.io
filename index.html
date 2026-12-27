@@ -38,8 +38,7 @@
       color: inherit;
     }
 
-    a:focus-visible,
-    .scroll-list:focus-visible {
+    a:focus-visible {
       outline: 3px solid var(--teal);
       outline-offset: 3px;
     }
@@ -82,7 +81,9 @@
 
     .links {
       display: flex;
+      align-items: center;
       gap: 20px;
+      flex-wrap: wrap;
     }
 
     .links a {
@@ -93,6 +94,17 @@
 
     .links a:hover {
       color: var(--teal);
+    }
+
+    .links .button.primary {
+      color: white;
+      padding: 8px 13px;
+      font-size: 13px;
+    }
+
+    .links .button.primary:hover {
+      color: white;
+      opacity: 0.92;
     }
 
     /* =========================
@@ -119,22 +131,22 @@
        Hero Section
        ========================= */
     .hero {
-      padding: 50px 0 37px;
+      padding: 50px 0 25px;
       border-bottom: 1px solid var(--line);
     }
 
     .eyebrow {
       color: var(--teal);
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 750;
       letter-spacing: 0.12em;
       text-transform: uppercase;
     }
 
     .hero h1 {
-      font-size: clamp(36px, 4.6vw, 59px);
-      letter-spacing: -0.05em;
-      line-height: 1.08;
+      font-size: clamp(20px, 2.4vw, 28px);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
       margin: 14px 0 19px;
     }
 
@@ -146,6 +158,7 @@
        Work & Project Cards
        ========================= */
     .work-area {
+      grid-column: 2;
       padding: 50px 0 24px;
     }
 
@@ -153,40 +166,12 @@
       font-size: 14px;
     }
 
-    .group {
-      margin-top: 24px;
-    }
-
-    .group-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-    }
-
-    .group h3 {
-      font-size: 17px;
-      margin: 0;
-    }
-
-    .group-head span {
-      font-size: 11px;
-      color: #6a8290;
-    }
-
-    /* Scrollable grid sized for AI-assistance and contribution details */
-    .scroll-list {
+    /* Fixed 4-tile grid with no scroll container */
+    .tiles-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      max-height: 380px;
-      overflow-y: auto;
-      overscroll-behavior: contain;
-      scrollbar-width: thin;
-      scrollbar-color: #91b7c2 #eaf1f4;
-      padding: 3px 9px 10px 2px;
-      align-content: start;
+      gap: 14px;
+      margin-top: 20px;
     }
 
     .tile {
@@ -248,15 +233,6 @@
       line-height: 1.4;
     }
 
-    .placeholder {
-      background: #fafdff;
-      border-style: dashed;
-    }
-
-    .placeholder .status {
-      color: #758d99;
-    }
-
     /* =========================
        Contact & Buttons
        ========================= */
@@ -304,6 +280,7 @@
       }
 
       .work-area {
+        grid-column: auto;
         padding: 30px 0;
       }
 
@@ -349,9 +326,8 @@
         padding: 0 16px 25px;
       }
 
-      .scroll-list {
+      .tiles-grid {
         grid-template-columns: 1fr;
-        max-height: 490px;
       }
 
       .tile {
@@ -367,9 +343,14 @@
     <nav>
       <div class="brand">DANE FRISCH</div>
       <div class="links">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#contact">Contact</a>
+
+        <!-- Replace href below with your direct calendar booking URL when ready, or keep mailto: to request a calendar invite -->
+        <a
+          class="button primary"
+          href="mailto:dane.frisch0@gmail.com?subject=Calendar%20Invite%20Request%20-%20Find%20Time%20to%20Connect&amp;body=Hello%20Dane%2C%0A%0AI%27d%20like%20to%20request%20a%20calendar%20invite%20to%20connect.%0A%0AProposed%20days%20and%20times%3A%0A-%20%0A-%20%0A%0AThank%20you%2C"
+        >
+          Find a time to connect
+        </a>
       </div>
     </nav>
   </header>
@@ -381,203 +362,151 @@
       <!-- Left Column: Hero, About, Contact -->
       <div class="profile">
         <section class="hero">
-          <div class="eyebrow">Technology · Engineering · Systems</div>
-          <h1>Exploring <span>how systems work.</span></h1>
-          <p>
-            I'm interested in how technology, people, and processes connect, and how
-            thoughtful design can make complicated tasks simpler.
-          </p>
+          <div class="eyebrow">Software Developer</div>
+          <h1>
+            Hi, I'm <span>Dane Frisch</span>.<br />
+            I build practical tools that help people
+            make decisions and work more effectively.
+          </h1>
         </section>
 
         <section class="section about" id="about">
           <h2>About me</h2>
           <p>
-            I'm a student at Grand Rapids Community College exploring pathways in
-            engineering, technology, and systems design. I enjoy looking at how the
+            I'm a student at Grand Rapids Community College exploring software development. I enjoy looking at how the
             pieces of a problem fit together, organizing information, and building
-            practical tools that help people make decisions or work more effectively.
+            practical tools that help people make decisions or work more effectively
+            to improve the world around us.
           </p>
           <p>
-            My interests cross technical and business areas. I'm especially drawn to
-            projects where I can understand a process, identify what's missing, and
-            turn an idea into something useful.
+            Most recently in my work career, I worked for an HR Tech consulting company where
+            I worked with proprietary software to improve data quality and reporting through manual QA testing
+            and data entry. Along with that, I worked in the preproduction phase identifying UI bugs and
+            payment logic issues. Before working for Alight, I was well versed in the banking industry working with
+            financial data and client accounts.
           </p>
           <p>
-            I use AI as a tool to explore ideas, develop solutions, and accelerate
-            learning. I define the problem and requirements, review AI-assisted work,
-            test results, and decide how the solution should function.
+            My current project focus is on creating innovative solutions that bridge the
+            gap between technology and user needs, where I can understand a
+            process, identify what's missing to
+            bring an idea to life through simple, elegant, and effective solutions.
+          </p>
+          <p>
+            AI is an essential tool in my workflow. It allows
+            the opportunity to explore ideas, develop solutions, and accelerate
+            learning.
+
+            I hope my work is a muse to spark innovation in your work and others
+            as it has for me.
           </p>
         </section>
 
         <section class="section contact-section" id="contact">
-          <h2>Contact</h2>
-          <p>Interested in a project or opportunity? Reach out to arrange a time to talk.</p>
-
-          <div class="contact-actions">
-            <a
-              class="button primary"
-              href="mailto:dane.frisch0@gmail.com?subject=Meeting%20Request&amp;body=Hello%20Dane%2C%0A%0AI%27d%20like%20to%20arrange%20a%20time%20to%20connect.%0A%0AMy%20availability%3A%20%0A%0AThank%20you%2C%0A"
-            >
-              Request a meeting
-            </a>
-            <a
-              class="button"
-              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dane.frisch0%40gmail.com&amp;su=Meeting%20Request"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Open Gmail
-            </a>
-            <a class="button" href="tel:+16164984019">616-498-4019</a>
-          </div>
-
-          <p style="font-size: 12px; margin-top: 12px;">
-            Email: <a href="mailto:dane.frisch0@gmail.com">dane.frisch0@gmail.com</a>
-          </p>
         </section>
       </div>
-      
 
       <!-- Right Column: Work & Projects -->
-
-      
       <section class="work-area" id="work">
-        <h2>Work &amp; projects</h2>
-        <p>
-          Below you will find a brief overview of completed projects. For more detail into each one, the Github link 
-          is displayed. 
-        </p>
-
-        <!-- Current Work -->
-        <div class="group">
-          <div class="group-head">
-            <h3>Current work</h3>
-            <span>Scroll for more ↓</span>
-          </div>
-
-          <div class="scroll-list" role="region" aria-label="Current work, scrollable" tabindex="0">
-            <article class="tile">
-              <div class="status">[GITHUB Link Insert</div>
-              <h4>Degree pathway planner</h4>
-              <p>Organizing college courses and transfer requirements to compare educational pathways.</p>
-              <div class="facts">
-                <div>
-                  <strong>Complete</strong>
-                  <span>Selected planning requirements, compared course information, identified mismatches, and refined the workbook.</span>
-                </div>
-                <div>
-                  <strong>Tools</strong>
-                  <span>Microsoft Excel</span>
-                </div>
-                <div>
-                  <strong>Skills</strong>
-                  <span>Information organization, requirements comparison</span>
-                </div>
-                <div>
-                  <strong>AI assistance</strong>
-                  <span>Formula and layout suggestions, troubleshooting support</span>
-                </div>
-                <div>
-                  <strong>Amount of time to complete</strong>
-                  <span>[insert time]</span>
-                </div>
+        <div class="tiles-grid">
+          <!-- Project 1 -->
+          <article class="tile">
+            <div class="status">GITHUB Link Insert</div>
+            <h4>Project 1</h4>
+            <p>[Insert Project 1 description]</p>
+            <div class="facts">
+              <div>
+                <strong>Project goal</strong>
+                <span>[Insert Project 1 goal]</span>
               </div>
-            </article>
-
-            <article class="tile">
-              <div class="status">GITHUB Link Insert</div>
-              <h4>Email-to-calendar workflow</h4>
-              <p>Exploring an appointment process from incoming email to confirmed invitation.</p>
-              <div class="facts">
-                <div>
-                  <strong>Project Deliverables</strong>
-                  <span>Defined the scheduling process and constraints, worked through Gmail integration, and tested the flow.</span>
-                </div>
-                <div>
-                  <strong>Tools</strong>
-                  <span>Power Automate, Gmail</span>
-                </div>
-                <div>
-                  <strong>Skills</strong>
-                  <span>Workflow design, automation, troubleshooting</span>
-                </div>
-                <div>
-                  <strong>AI assistance</strong>
-                  <span>Workflow guidance, configuration suggestions, troubleshooting</span>
-                </div>
+              <div>
+                <strong>Deliverables</strong>
+                <span>d1, d2, d3 [list]</span>
               </div>
-            </article>
-
-            <article class="tile">
-              <div class="status">GITHUB Link Insert</div>
-              <h4>Membership directory</h4>
-              <p>Designing member records and sequential IDs for an organized directory.</p>
-              <div class="facts">
-                <div>
-                  <strong>Project Deliverables</strong>
-                  <span>Specified required fields, ID numbering rules, and how the directory should be organized.</span>
-                </div>
-                <div>
-                  <strong>Tools</strong>
-                  <span>Excel, Office Scripts</span>
-                </div>
-                <div>
-                  <strong>Skills</strong>
-                  <span>Data structure, administrative automation</span>
-                </div>
-                <div>
-                  <strong>AI assistance</strong>
-                  <span>Spreadsheet structure and script suggestions</span>
-                </div>
+              <div>
+                <strong>Tools used</strong>
+                <span>t1, t2, t3 [list]</span>
               </div>
-            </article>
-
-            <article class="tile">
-              <div class="status">Developing</div>
-              <h4>Student project coordination</h4>
-              <p>Planning project documentation, responsibilities, and future student handoffs.</p>
-              <div class="facts">
-                <div>
-                  <strong>Project deliverables</strong>
-                  <span>Defined the goal of student continuity, responsibilities, and handoff needs.</span>
-                </div>
-                <div>
-                  <strong>Tools</strong>
-                  <span>Excel, documentation planning</span>
-                </div>
-                <div>
-                  <strong>Skills</strong>
-                  <span>Project organization, continuity planning</span>
-                </div>
-                <div>
-                  <strong>AI assistance</strong>
-                  <span>Planning and documentation suggestions</span>
-                </div>
+              <div>
+                <strong>How was AI used?</strong>
+                <span>[brief assist description]</span>
               </div>
-            </article>
-          </div>
-        </div>
-    
-            </article>
+            </div>
+          </article>
 
-            <article class="tile placeholder">
-              <div class="status">GITHUB Link Insert</div>
-              <h4>Previous project 2</h4>
-              <p>Reserved for a previous project, creation, or task.</p>
-            </article>
+          <!-- Project 2 -->
+          <article class="tile">
+            <div class="status">GITHUB Link Insert</div>
+            <h4>Project 2</h4>
+            <p>[Insert Project 2 description]</p>
+            <div class="facts">
+              <div>
+                <strong>Project goal</strong>
+                <span>[Insert Project 2 goal]</span>
+              </div>
+              <div>
+                <strong>Deliverables</strong>
+                <span>d1, d2, d3 [list]</span>
+              </div>
+              <div>
+                <strong>Tools used</strong>
+                <span>t1, t2, t3 [list]</span>
+              </div>
+              <div>
+                <strong>How was AI used?</strong>
+                <span>[brief assist description]</span>
+              </div>
+            </div>
+          </article>
 
-            <article class="tile placeholder">
-              <div class="status">Available slot</div>
-              <h4>Previous project 3</h4>
-              <p>Another completed-work entry can go here.</p>
-            </article>
+          <!-- Project 3 -->
+          <article class="tile">
+            <div class="status">GITHUB Link Insert</div>
+            <h4>Project 3</h4>
+            <p>[Insert Project 3 description]</p>
+            <div class="facts">
+              <div>
+                <strong>Project goal</strong>
+                <span>[Insert Project 3 goal]</span>
+              </div>
+              <div>
+                <strong>Deliverables</strong>
+                <span>d1, d2, d3 [list]</span>
+              </div>
+              <div>
+                <strong>Tools used</strong>
+                <span>t1, t2, t3 [list]</span>
+              </div>
+              <div>
+                <strong>How was AI used?</strong>
+                <span>[brief assist description]</span>
+              </div>
+            </div>
+          </article>
 
-            <article class="tile placeholder">
-              <div class="status">Available slot</div>
-              <h4>Previous project 4</h4>
-              <p>Another completed-work entry can go here.</p>
-            </article>
-          </div>
+          <!-- Project 4 -->
+          <article class="tile">
+            <div class="status">GITHUB Link Insert</div>
+            <h4>Project 4</h4>
+            <p>[Insert Project 4 description]</p>
+            <div class="facts">
+              <div>
+                <strong>Project goal</strong>
+                <span>[Insert Project 4 goal]</span>
+              </div>
+              <div>
+                <strong>Deliverables</strong>
+                <span>d1, d2, d3 [list]</span>
+              </div>
+              <div>
+                <strong>Tools used</strong>
+                <span>t1, t2, t3 [list]</span>
+              </div>
+              <div>
+                <strong>How was AI used?</strong>
+                <span>[brief assist description]</span>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
     </div>
